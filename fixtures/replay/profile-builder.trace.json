@@ -1,0 +1,9 @@
+{
+  "steps": [
+    { "kind": "thought", "content": "Plan: extract skills, parse experience, then assemble a profile summary." },
+    { "kind": "tool_call", "tool": "skill-extractor", "content": "extract_skills(resume) → LangGraph, Claude, MCP, AWS, Node.js, PostgreSQL" },
+    { "kind": "tool_call", "tool": "experience-parser", "content": "parse_experience(resume) → Built a customer-support agent with LangGraph + Claude; 3 yrs prior backend engineering." },
+    { "kind": "output", "content": "Jordan Lee builds agentic systems with LangGraph, Claude, and MCP, deployed on AWS, backed by 3 years of Node.js/PostgreSQL backend experience." }
+  ],
+  "stepCount": 4
+}

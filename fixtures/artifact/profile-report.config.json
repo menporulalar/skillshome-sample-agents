@@ -1,0 +1,9 @@
+{
+  "agent": "profile-report",
+  "model": "claude-haiku-4-5",
+  "maxTokens": 900,
+  "format": "markdown",
+  "sections": ["summary", "skills_table", "improvements"],
+  "scoreScale": "1-5",
+  "note": "The config that produced sample-profile-report.md. Served at /artifacts and linked from the artifact-tier showcase."
+}
